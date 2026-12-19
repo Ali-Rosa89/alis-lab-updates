@@ -1,0 +1,11 @@
+{
+  "app": "alis-lab-prof",
+  "version": "1.1.0",
+  "tag": "ext-v1.1.0",
+  "published_at": "2026-12-19T13:59:30Z",
+  "release_url": "https://github.com/Ali-Rosa89/alis-lab/releases/tag/ext-v1.1.0",
+  "download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.1.0/alis-lab-1.1.0.mcpb",
+  "skill_download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.1.0/prof-ali-rosa-skill.zip",
+  "private": true,
+  "notes": "Claude extension 1.1.0: stays current with news, regulations and releases\n\n- News sources: Google News (Pokémon VGC, Pokémon Champions competitive),\n  Limitless enabled by default for every Champions regulation (teams are\n  filed under the regulation Limitless reports)\n- New regulations are discovered daily from Pokémon Showdown's format list,\n  with their banlists (applied to validation and the team engine); new\n  featured regulations get replay sources automatically and borrow the\n  previous regulation's stats until Smogon publishes theirs; the Prof.\n  announces them at the start of the chat\n- Daily update check against GitHub Releases (tags ext-vX.Y.Z); the Prof.\n  tells the trainer when a newer version is out, with the download link\n- GitHub Actions workflow: release on every version pushed to main, and a\n  weekly data update (@smogon/calc, regulations/banlists, offline Smogon\n  snapshot) that bumps the patch version and publishes it\n- Version read from package.json; bump script; 22 tests"
+}
