@@ -1,11 +1,11 @@
 {
   "app": "alis-lab-prof",
-  "version": "1.1.0",
-  "tag": "ext-v1.1.0",
-  "published_at": "2026-12-19T13:59:30Z",
-  "release_url": "https://github.com/Ali-Rosa89/alis-lab/releases/tag/ext-v1.1.0",
-  "download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.1.0/alis-lab-1.1.0.mcpb",
-  "skill_download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.1.0/prof-ali-rosa-skill.zip",
+  "version": "1.2.0",
+  "tag": "ext-v1.2.0",
+  "published_at": "2026-12-19T16:03:02Z",
+  "release_url": "https://github.com/Ali-Rosa89/alis-lab/releases/tag/ext-v1.2.0",
+  "download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.2.0/alis-lab-1.2.0.mcpb",
+  "skill_download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.2.0/prof-ali-rosa-skill.zip",
   "private": true,
-  "notes": "Claude extension 1.1.0: stays current with news, regulations and releases\n\n- News sources: Google News (Pokémon VGC, Pokémon Champions competitive),\n  Limitless enabled by default for every Champions regulation (teams are\n  filed under the regulation Limitless reports)\n- New regulations are discovered daily from Pokémon Showdown's format list,\n  with their banlists (applied to validation and the team engine); new\n  featured regulations get replay sources automatically and borrow the\n  previous regulation's stats until Smogon publishes theirs; the Prof.\n  announces them at the start of the chat\n- Daily update check against GitHub Releases (tags ext-vX.Y.Z); the Prof.\n  tells the trainer when a newer version is out, with the download link\n- GitHub Actions workflow: release on every version pushed to main, and a\n  weekly data update (@smogon/calc, regulations/banlists, offline Smogon\n  snapshot) that bumps the patch version and publishes it\n- Version read from package.json; bump script; 22 tests"
+  "notes": "Versione 1.2.0: verifica delle mosse, ottimizzatore EV/SP, anteprima e replay\n\nNovità per il Prof. Ali Rosa:\n- Verifica completa della legalità: mosse imparabili, abilità e Pokémon disponibili in Scarlatto/Violetto e in Pokémon Champions, con i dati di Pokémon Showdown aggiornati ogni settimana.\n- optimize_spread: gli EV/SP minimi e la natura migliore per resistere a un attacco, superare in velocità un Pokémon o mandare KO un bersaglio.\n- team_preview: all'anteprima ti dice quali Pokémon portare, con chi aprire e cosa minaccia ogni avversario.\n- analyze_replay: analisi turno per turno di un replay di Showdown.\n- my_battles: importa i tuoi replay e calcola le vittorie per apertura, per Pokémon e contro i Pokémon che ti battono più spesso.\n- team_card: scheda del team con gli sprite e l'Open Team Sheet.\n- Dati dei tornei più puliti (eventi Limitless con il regolamento sbagliato), Intimidate nei confronti del motore offline, risposte più compatte.\n- L'avviso di nuova versione funziona anche con il repository privato."
 }
