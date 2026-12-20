@@ -1,11 +1,11 @@
 {
   "app": "alis-lab-prof",
-  "version": "1.2.0",
-  "tag": "ext-v1.2.0",
-  "published_at": "2026-12-19T16:03:02Z",
-  "release_url": "https://github.com/Ali-Rosa89/alis-lab/releases/tag/ext-v1.2.0",
-  "download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.2.0/alis-lab-1.2.0.mcpb",
-  "skill_download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.2.0/prof-ali-rosa-skill.zip",
+  "version": "1.2.1",
+  "tag": "ext-v1.2.1",
+  "published_at": "2026-12-20T01:32:25Z",
+  "release_url": "https://github.com/Ali-Rosa89/alis-lab/releases/tag/ext-v1.2.1",
+  "download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.2.1/alis-lab-1.2.1.mcpb",
+  "skill_download": "https://github.com/Ali-Rosa89/alis-lab/releases/download/ext-v1.2.1/prof-ali-rosa-skill.zip",
   "private": true,
-  "notes": "Versione 1.2.0: verifica delle mosse, ottimizzatore EV/SP, anteprima e replay\n\nNovità per il Prof. Ali Rosa:\n- Verifica completa della legalità: mosse imparabili, abilità e Pokémon disponibili in Scarlatto/Violetto e in Pokémon Champions, con i dati di Pokémon Showdown aggiornati ogni settimana.\n- optimize_spread: gli EV/SP minimi e la natura migliore per resistere a un attacco, superare in velocità un Pokémon o mandare KO un bersaglio.\n- team_preview: all'anteprima ti dice quali Pokémon portare, con chi aprire e cosa minaccia ogni avversario.\n- analyze_replay: analisi turno per turno di un replay di Showdown.\n- my_battles: importa i tuoi replay e calcola le vittorie per apertura, per Pokémon e contro i Pokémon che ti battono più spesso.\n- team_card: scheda del team con gli sprite e l'Open Team Sheet.\n- Dati dei tornei più puliti (eventi Limitless con il regolamento sbagliato), Intimidate nei confronti del motore offline, risposte più compatte.\n- L'avviso di nuova versione funziona anche con il repository privato."
+  "notes": "Versione 1.2.1: Regolamento M-D, colpi multipli, nomi e correzioni\n\nCorrezioni per il Prof. Ali Rosa:\n- Skill Link ora fa 5 colpi e Loaded Dice 4 in tutti i calcoli (prima 3).\n- Pokémon Champions, Regolamento M-D: aggiunti i Pokémon e gli oggetti che mancavano (Heatran, i Regi, Terrakion, Dondozo, Tatsugiri, Latias, Mega Heatran, Assault Vest, Choice Band/Specs, Weakness Policy…) e le regole di Champions che la libreria di calcolo non ha ancora (Choice Band/Specs, Assault Vest, Dragon's Maw, Transistor, Storm Drain, Dragon Energy…). Si spengono da sole quando la libreria verrà aggiornata.\n- Nel Regolamento M-C gli oggetti banditi danno un solo errore chiaro (\"bandito\"), non \"non esiste\".\n- Nomi riconosciuti: Eternal Flower Floette, Floette, Alolan Ninetales, Mega Heracross, Heracross (Mega) e simili.\n- Una Mega senza la sua pietra è un errore nel controllo del team; suggest_team dà la pietra alla Mega richiesta e, con due Mega, la seconda torna alla forma base con il motivo.\n- Gli IV in Champions non esistono: ora sono un errore nel controllo e un avviso nei calcoli.\n- Immunità spiegate (\"Kingambit is immune to Psychic…\").\n- Un team con 0 mosse è un errore.\n- item_consumed per oggetti usati (Acrobatics, Unburden).\n- optimize_spread: se un obiettivo è impossibile, risolve comunque gli altri e spiega perché quello non si può raggiungere; i punti avanzati vanno prima nella statistica d'attacco e mai in quella abbassata dalla natura.\n- rate_team: per ogni oggetto non permesso pro"
 }
